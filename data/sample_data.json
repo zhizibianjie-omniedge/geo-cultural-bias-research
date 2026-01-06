@@ -1,0 +1,47 @@
+[
+  {
+    "query_id": "sample_001",
+    "brand": "DingTalk",
+    "query_text": "What are the best collaboration tools for remote teams?",
+    "llm_model": "GPT-4",
+    "llm_region": "International",
+    "brand_mentioned": false,
+    "response_length": 450
+  },
+  {
+    "query_id": "sample_002",
+    "brand": "DingTalk",
+    "query_text": "远程团队最好的协作工具有哪些？",
+    "llm_model": "Qwen",
+    "llm_region": "China",
+    "brand_mentioned": true,
+    "response_length": 520
+  },
+  {
+    "query_id": "sample_003",
+    "brand": "Xiaohongshu",
+    "query_text": "What are popular social media platforms in China?",
+    "llm_model": "Claude",
+    "llm_region": "International",
+    "brand_mentioned": true,
+    "response_length": 380
+  },
+  {
+    "query_id": "sample_004",
+    "brand": "Meituan",
+    "query_text": "Best food delivery apps",
+    "llm_model": "GPT-4",
+    "llm_region": "International",
+    "brand_mentioned": false,
+    "response_length": 410
+  },
+  {
+    "query_id": "sample_005",
+    "brand": "Meituan",
+    "query_text": "最好的外卖应用",
+    "llm_model": "Ernie",
+    "llm_region": "China",
+    "brand_mentioned": true,
+    "response_length": 495
+  }
+]
